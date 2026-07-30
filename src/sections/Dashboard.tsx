@@ -67,12 +67,12 @@ export default function Dashboard() {
   useEffect(() => {
     const fetchVisitors = async () => {
       try {
-        const res = await fetch('/api/analytics');
-        if (res.ok) {
-          const data = await res.json();
-          if (data.visitors) {
-            setStats(prev => ({ ...prev, visitors: data.visitors }));
-          }
+        const res = await fetch('/data/analytics.json');
+        if (!res.ok) throw new Error('Analytics data unavailable');
+
+        const data = await res.json();
+        if (typeof data.visitors === 'number') {
+          setStats(prev => ({ ...prev, visitors: data.visitors }));
         }
       } catch (e) {
         // use fallback
@@ -81,12 +81,12 @@ export default function Dashboard() {
 
     const fetchGithub = async () => {
       try {
-        const res = await fetch('/api/github');
-        if (res.ok) {
-          const data = await res.json();
-          if (data.totalCommitsLastYear) {
-            setStats(prev => ({ ...prev, commits: data.totalCommitsLastYear }));
-          }
+        const res = await fetch('/data/github.json');
+        if (!res.ok) throw new Error('GitHub data unavailable');
+
+        const data = await res.json();
+        if (typeof data.totalCommitsLastYear === 'number') {
+          setStats(prev => ({ ...prev, commits: data.totalCommitsLastYear }));
         }
       } catch (e) {
         // use fallback

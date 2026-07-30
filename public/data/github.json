@@ -1,0 +1,41 @@
+{
+  "username": "amosanand",
+  "publicRepos": 24,
+  "totalCommitsLastYear": 1482,
+  "followers": 184,
+  "starsCount": 42,
+  "pinnedProjects": [
+    {
+      "name": "garage-erp",
+      "description": "Enterprise Automotive CRM & Job-Card ERP system built with React, Node, and MongoDB.",
+      "language": "TypeScript",
+      "stars": 12,
+      "forks": 3,
+      "url": "https://github.com/amosanand/garage-erp"
+    },
+    {
+      "name": "coaching-erp",
+      "description": "All-in-one Educational Institution Portal serving 500+ active students.",
+      "language": "TypeScript",
+      "stars": 8,
+      "forks": 2,
+      "url": "https://github.com/amosanand/coaching-erp"
+    },
+    {
+      "name": "ai-assistant-suite",
+      "description": "Generative AI agents and autonomous automated chatbot systems utilizing LLMs and RAG.",
+      "language": "JavaScript",
+      "stars": 15,
+      "forks": 4,
+      "url": "https://github.com/amosanand/ai-assistants"
+    },
+    {
+      "name": "invoice-sys",
+      "description": "Client-side PDF invoicing solution with templates and local storage cataloging.",
+      "language": "TypeScript",
+      "stars": 7,
+      "forks": 1,
+      "url": "https://github.com/amosanand/invoice-sys"
+    }
+  ]
+}

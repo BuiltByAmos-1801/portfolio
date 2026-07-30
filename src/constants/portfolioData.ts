@@ -106,7 +106,7 @@ export const PERSONAL_INFO = {
   title: "Software Engineer • AI Developer • Entrepreneur",
   agency: "Built By Amos",
   agencyUrl: "https://builtbyamos.in",
-  email: "amosanand12@gmail.com", // standard contact email
+  email: "builtbiamos@gmail.com", // standard contact email
   phone: "+91 9900112233", // placeholder or real, formatting beautifully
   whatsapp: "https://wa.me/919900112233",
   location: "Ranchi, Jharkhand, India",
@@ -197,7 +197,7 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
     role: "Founder & Creative Director",
     company: "Built By Amos",
     location: "Ranchi, Jharkhand, India",
-    period: "2026 - Present",
+    period: "2025 - Present",
     description: [
       "Providing design-first software development, specializing in premium web experiences, custom SaaS, and automation systems.",
       "Leading technical architecture, product scoping, UI/UX designing, and full-stack development for global and local clients.",
@@ -235,47 +235,71 @@ export const EDUCATION_TIMELINE: EducationItem[] = [
   {
     degree: "Diploma in Computer Science Engineering",
     institution: "Jharkhand University of Technology (JUT), Ranchi",
-    period: "2021 - 2024",
+    period: "2024 - 2027 (Ongoing)",
     description: "Rigorous curriculum focused on Operating Systems, Database Management (DBMS), Data Structures, Algorithms, Software Engineering principles, and Web Development."
   },
   {
     degree: "Matriculation (10th Standard)",
-    institution: "St. John's High School, Ranchi",
-    period: "Completed 2021",
-    description: "Graduated with top marks, emphasizing Mathematics, Science, and Computer Application basics."
+    institution: "BNT St. Mary's School, Ranchi",
+    period: "Completed 2024",
+    description: "Graduated with key focus on mathematics, science, and computer application basics."
   }
 ];
 
 export const CERTIFICATIONS: CertificationItem[] = [
   {
-    title: "Full-Stack Web Development Mastery",
-    issuer: "Udemy / Online Academy",
-    date: "2023",
+    title: "Web Development",
+    issuer: "Skill India",
+    date: "2024",
     image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=400&auto=format&fit=crop"
   },
   {
-    title: "Internet of Things (IoT) Applications",
-    issuer: "JUT Certification Board",
-    date: "2023",
+    title: "UI/UX Designing",
+    issuer: "Skill India",
+    date: "2024",
+    image: "https://images.unsplash.com/photo-1561070791-26c113006238?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    title: "Solar Panel Technician",
+    issuer: "Skill India",
+    date: "2024",
+    image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    title: "Software Testing & QA",
+    issuer: "Skill India",
+    date: "2024",
+    image: "https://images.unsplash.com/photo-1618401471353-b98aedd07871?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    title: "Software Development",
+    issuer: "Skill India",
+    date: "2025",
+    image: "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    title: "Digital Mitra",
+    issuer: "Skill India",
+    date: "2025",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    title: "ChatGPT Professional",
+    issuer: "Skill India",
+    date: "2025",
+    image: "https://images.unsplash.com/photo-1677442136019-21780efad99a?q=80&w=400&auto=format&fit=crop"
+  },
+  {
+    title: "Internet of Things (IoT)",
+    issuer: "Skill India",
+    date: "2024",
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=400&auto=format&fit=crop"
   },
   {
     title: "Cyber Security Fundamentals",
-    issuer: "Google / Coursera",
-    date: "2024",
+    issuer: "Skill India",
+    date: "2025",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=400&auto=format&fit=crop"
-  },
-  {
-    title: "Software Engineering Principles",
-    issuer: "IBM / Coursera",
-    date: "2024",
-    image: "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?q=80&w=400&auto=format&fit=crop"
-  },
-  {
-    title: "Software Testing & Quality Assurance",
-    issuer: "Infosys Springboard",
-    date: "2024",
-    image: "https://images.unsplash.com/photo-1618401471353-b98aedd07871?q=80&w=400&auto=format&fit=crop"
   }
 ];
 
@@ -454,46 +478,25 @@ export const WORKSPACE_SETUP: WorkspaceItem[] = [
 
 export const JOURNEY_TIMELINE: TimelineMilestone[] = [
   {
-    year: "2021",
-    title: "The Genesis",
-    subtitle: "St. John's High School",
-    description: "Discovered a passion for algorithms and computers. Hand-coded my first static web elements using plain HTML, CSS, and basic JavaScript.",
+    year: "2024",
+    title: "Academics & Operations",
+    subtitle: "BNT St. Mary's School & JUT",
+    description: "Completed matriculation from BNT St. Mary's School, enrolled in CSE Diploma at Jharkhand University of Technology (JUT), and developed portals for Joyal Services.",
     icon: "GraduationCap"
   },
   {
-    year: "2022",
-    title: "Engineering Foundation",
-    subtitle: "Diploma in CSE at JUT",
-    description: "Enrolled in Jharkhand University of Technology. Gained deep grounding in databases, network topologies, and backend structures.",
-    icon: "BookOpen"
-  },
-  {
-    year: "2023",
-    title: "Going Professional",
-    subtitle: "Freelancing & SaaS Init",
-    description: "Began coding custom software for local shops. Successfully deployed the Garage Management ERP system, solving a critical invoice and inventory bottleneck.",
-    icon: "Briefcase"
-  },
-  {
-    year: "2024",
-    title: "Corporate Experience",
-    subtitle: "Joyal Services Pvt. Ltd.",
-    description: "Hired to lead full-stack modules. Scaled internal portals and optimized data flows, proving capability to work in multi-stakeholder structures.",
-    icon: "Workflow"
-  },
-  {
     year: "2025",
-    title: "AI Integration & Auto",
-    subtitle: "Shivam Automobiles & Agentic AI",
-    description: "Expanded consultation. Built custom AI automation triggers and WhatsApp alert systems. Deeply researched LLM pipelines.",
-    icon: "Cpu"
+    title: "Agency Genesis",
+    subtitle: "Founding Built By Amos",
+    description: "Launched premium coding agency Built By Amos. Commenced IT consultation at Shivam Automobiles, deploying custom ERP and messaging flows.",
+    icon: "Rocket"
   },
   {
     year: "2026",
-    title: "Founder Launch",
-    subtitle: "Built By Amos",
-    description: "Launched my premium coding agency. Helping global businesses translate complex requirements into state-of-the-art SaaS and AI systems.",
-    icon: "Rocket"
+    title: "AI & SaaS Scaled",
+    subtitle: "Advanced Agentic Workflows",
+    description: "Integrating LLM pipelines, autonomous lead capture, and design-first Next.js SaaS platforms for clients globally.",
+    icon: "Cpu"
   }
 ];
 
@@ -582,18 +585,39 @@ export const TESTIMONIALS: TestimonialItem[] = [
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop"
   },
   {
-    name: "Elena Rostova",
-    role: "Founder",
-    company: "Vivid Media Studio",
-    quote: "Working with Built By Amos was a delight. Amos delivered an incredibly fast, custom-animated booking website that looks like it belongs to a Fortune 500 company. Truly world-class frontend engineering.",
+    name: "Jenny",
+    role: "Founder & Lead Artist",
+    company: "Oracle Tattoo",
+    quote: "Working with Built By Amos was a delight. Amos delivered an incredibly fast, custom-animated booking website for Oracle Tattoo that has streamlined our client scheduling and showcased our art portfolio beautifully.",
     avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop"
   },
   {
-    name: "Vikram Sen",
+    name: "Prashant Kumar",
     role: "Director of Operations",
     company: "Joyal Services",
     quote: "Amos's capability to understand business logic and translate it into a simple software interface is remarkable. He didn't just write code; he restructured our internal database tables to reduce load latency.",
     avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    name: "Sadiq Khan",
+    role: "Music Artist & Producer",
+    company: "Sadiq Khan Music",
+    quote: "The artist portal built by Amos is absolute fire. The design perfectly fits my brand, the transitions are smooth, and direct event bookings have gone up significantly.",
+    avatar: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    name: "Ashish Kumar",
+    role: "Owner",
+    company: "Rapid Cure Pharma",
+    quote: "Amos designed a perfect digital presence for our pharmacy. The billing workflows and local SEO setup have helped customers find us easily and increased our daily footfall.",
+    avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    name: "Vishal Pandey",
+    role: "Founder",
+    company: "Gift Hub",
+    quote: "We hired Amos to build our online gift shop showcase. The catalog is extremely smooth, loads instantly on mobile, and the custom cart animations are loved by our clients.",
+    avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=150&auto=format&fit=crop"
   }
 ];
 
@@ -606,8 +630,7 @@ export interface GalleryItem {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   { id: 1, title: "Generative AI Systems", category: "Workspace", image: "/assets/BuiltByAmos.png" },
-  { id: 2, title: "Amos Anand in Ranchi Office", category: "Profile", image: "/assets/MainAuthor.png" },
-  { id: 3, title: "Client ERP System Mockup", category: "Workspace", image: "/assets/BBA-services.png" },
-  { id: 4, title: "Amos Anand Transparent Portrait", category: "Profile", image: "/assets/AmosBBA.png" }
+  { id: 2, title: "Client ERP System Mockup", category: "Workspace", image: "/assets/BBA-services.png" },
+  { id: 3, title: "Amos Anand Transparent Portrait", category: "Profile", image: "/assets/AmosBBA.png" }
 ];
 

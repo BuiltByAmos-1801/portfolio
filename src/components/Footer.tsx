@@ -10,18 +10,14 @@ export default function Footer() {
   const [visitorCount, setVisitorCount] = useState<number>(3147);
 
   useEffect(() => {
-    const recordPageView = async () => {
+    const loadAnalytics = async () => {
       try {
-        const res = await fetch('/api/analytics', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ page: 'home' })
-        });
-        if (res.ok) {
-          const data = await res.json();
-          if (data.visitors) {
-            setVisitorCount(data.visitors);
-          }
+        const res = await fetch('/data/analytics.json');
+        if (!res.ok) throw new Error('Analytics data unavailable');
+
+        const data = await res.json();
+        if (typeof data.visitors === 'number') {
+          setVisitorCount(data.visitors);
         }
       } catch (err) {
         try {
@@ -36,7 +32,7 @@ export default function Footer() {
       }
     };
 
-    recordPageView();
+    loadAnalytics();
   }, []);
 
   return (

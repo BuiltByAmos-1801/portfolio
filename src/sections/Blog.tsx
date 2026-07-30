@@ -156,7 +156,7 @@ export default function Blog() {
                   {selectedPost.excerpt}
                 </p>
                 <p className="text-xs text-slate-600 dark:text-zinc-450 leading-relaxed">
-                  In this detailed journal entry, Amos Anand covers standard implementations of modern developer workflows, API integrations, and product validation checks. Read the full post on our Medium/LinkedIn pages or align with Amos at amosanand12@gmail.com for custom SaaS code consultancy.
+                  In this detailed journal entry, Amos Anand covers standard implementations of modern developer workflows, API integrations, and product validation checks. Read the full post on our Medium/LinkedIn pages or align with Amos at builtbiamos@gmail.com for custom SaaS code consultancy.
                 </p>
               </div>
 

@@ -80,7 +80,7 @@ export default function AIChatbot() {
     }
   };
 
-  const handleSend = async (e: React.FormEvent) => {
+  const handleSend = (e: React.FormEvent) => {
     e.preventDefault();
     if (!input.trim()) return;
 
@@ -90,50 +90,30 @@ export default function AIChatbot() {
     setInput('');
     setIsTyping(true);
 
-    try {
-      const res = await fetch('/api/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ prompt: userText })
-      });
+    setTimeout(() => {
+      let localReply = "I'm not sure about that. You can write to Amos directly at builtbiamos@gmail.com or call his agency Built By Amos at https://builtbyamos.in!";
+      const query = userText.toLowerCase();
 
-      if (res.ok) {
-        const data = await res.json();
-        if (data.reply) {
-          const aiMsg: Message = { sender: 'ai', text: data.reply, timestamp: new Date() };
-          setMessages((prev) => [...prev, aiMsg]);
-          setIsTyping(false);
-          return;
-        }
+      if (query.includes('hire') || query.includes('contact') || query.includes('email') || query.includes('number')) {
+        localReply = `You can hire Amos Anand by sending an inquiry on the Contact Form below, emailing him at ${PERSONAL_INFO.email}, or checking his agency website ${PERSONAL_INFO.agencyUrl}.`;
+      } else if (query.includes('skill') || query.includes('tech') || query.includes('stack') || query.includes('language')) {
+        localReply = "Amos Anand specializes in Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Node.js, MongoDB, PostgreSQL, and automated AI agent workflows.";
+      } else if (query.includes('project') || query.includes('portfolio') || query.includes('garage') || query.includes('erp')) {
+        localReply = "Amos Anand has built several systems, notably the Garage Management ERP (Shivam Automobiles), a Coaching Center ERP portal, and custom payment web apps. View the 'Featured Projects' panel for details.";
+      } else if (query.includes('experience') || query.includes('job') || query.includes('work')) {
+        localReply = "Amos is the Founder of Built By Amos software agency, and has worked as a Freelance Full Stack Engineer building high-end custom SaaS projects since 2024.";
+      } else if (query.includes('education') || query.includes('college') || query.includes('diploma')) {
+        localReply = "Amos completed his Matriculation from BNT St. Mary's School in 2024 and is currently pursuing his Diploma in Computer Science Engineering from Jharkhand University of Technology (JUT) (2024-2027).";
+      } else if (query.includes('price') || query.includes('rate') || query.includes('cost')) {
+        localReply = "Amos Anand's freelance rates vary depending on project scale, typically ranging from custom landing pages to enterprise SaaS ERP modules. Contact him directly for a tailored proposal quote.";
+      } else if (query.includes('hello') || query.includes('hi') || query.includes('hey')) {
+        localReply = "Hello! I am Amos AI. You can ask me about Amos's skills, experience, key projects like Garage ERP, or contact channels.";
       }
-      throw new Error("API Fallback");
-    } catch (err) {
-      // Local NLP facts matching router if network is slow or API key is absent
-      setTimeout(() => {
-        let localReply = "I'm not sure about that. You can write to Amos directly at amosanand12@gmail.com or call his agency Built By Amos at https://builtbyamos.in!";
-        const query = userText.toLowerCase();
 
-        if (query.includes('hire') || query.includes('contact') || query.includes('email') || query.includes('number')) {
-          localReply = `You can hire Amos Anand by sending an inquiry on the Contact Form below, emailing him at ${PERSONAL_INFO.email}, or checking his agency website ${PERSONAL_INFO.agencyUrl}.`;
-        } else if (query.includes('skill') || query.includes('tech') || query.includes('stack') || query.includes('language')) {
-          localReply = "Amos Anand specializes in Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Node.js, MongoDB, PostgreSQL, and automated AI agent workflows.";
-        } else if (query.includes('project') || query.includes('portfolio') || query.includes('garage') || query.includes('erp')) {
-          localReply = "Amos Anand has built several systems, notably the Garage Management ERP (Shivam Automobiles), a Coaching Center ERP portal, and custom payment web apps. View the 'Featured Projects' panel for details.";
-        } else if (query.includes('experience') || query.includes('job') || query.includes('work')) {
-          localReply = "Amos is the Founder of Built By Amos software agency, and has worked as a Freelance Full Stack Engineer building high-end custom SaaS projects since 2024.";
-        } else if (query.includes('education') || query.includes('college') || query.includes('diploma')) {
-          localReply = "Amos completed his Diploma in Computer Science & Engineering from Jharkhand University of Technology (JUT) in Ranchi, Jharkhand, India.";
-        } else if (query.includes('price') || query.includes('rate') || query.includes('cost')) {
-          localReply = "Amos Anand's freelance rates vary depending on project scale, typically ranging from custom landing pages to enterprise SaaS ERP modules. Contact him directly for a tailored proposal quote.";
-        } else if (query.includes('hello') || query.includes('hi') || query.includes('hey')) {
-          localReply = "Hello! I am Amos AI. You can ask me about Amos's skills, experience, key projects like Garage ERP, or contact channels.";
-        }
-
-        const aiMsg: Message = { sender: 'ai', text: localReply, timestamp: new Date() };
-        setMessages((prev) => [...prev, aiMsg]);
-        setIsTyping(false);
-      }, 1000);
-    }
+      const aiMsg: Message = { sender: 'ai', text: localReply, timestamp: new Date() };
+      setMessages((prev) => [...prev, aiMsg]);
+      setIsTyping(false);
+    }, 700);
   };
 
   return (
