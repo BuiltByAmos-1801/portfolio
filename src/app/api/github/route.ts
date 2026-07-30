@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
 
+export const dynamic = 'force-static';
+
 export async function GET() {
   // Returns highly polished cached stats representing Amos Anand's profile.
   // Can be easily modified to fetch live data if a GITHUB_TOKEN environment variable is added.
