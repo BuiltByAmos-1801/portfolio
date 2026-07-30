@@ -7,8 +7,14 @@ import { PERSONAL_INFO } from '@/constants/portfolioData';
 
 const TITLES = [
   'Software Engineer',
+  'Full Stack Developer',
+  'Web Developer',
+  'Android Developer',
   'AI Developer',
-  'Entrepreneur',
+  'Python Developer',
+  'React Developer',
+  'Next.js Developer',
+  'Freelancer',
   'Founder of Built By Amos'
 ];
 
@@ -37,7 +43,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-500/10 dark:bg-emerald-500/10 border border-blue-500/20 dark:border-emerald-500/30 text-blue-600 dark:text-emerald-450 text-xs font-semibold uppercase tracking-wider"
+            className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-500/10 dark:bg-emerald-500/10 border border-blue-500/20 dark:border-emerald-500/30 text-blue-600 dark:text-emerald-455 text-xs font-semibold uppercase tracking-wider"
           >
             <span className="w-2 h-2 rounded-full bg-blue-500 dark:bg-emerald-400 animate-pulse" />
             <span>{PERSONAL_INFO.status}</span>
@@ -45,25 +51,20 @@ export default function Hero() {
 
           {/* Heading Name */}
           <div className="space-y-2">
-            <motion.h2 
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.1, duration: 0.5 }}
-              className="text-slate-500 dark:text-zinc-400 text-lg font-mono"
-            >
-              Hi, I'm
-            </motion.h2>
             <motion.h1 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="text-5xl md:text-7xl font-black font-sans tracking-tight text-slate-900 dark:text-white"
+              className="text-4xl md:text-6xl font-black font-sans tracking-tight text-slate-900 dark:text-white leading-tight"
             >
-              {PERSONAL_INFO.name}
+              Hi, I'm <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-cyan-500 dark:from-violet-400 dark:to-cyan-400">{PERSONAL_INFO.name}</span>
+              <span className="block text-lg md:text-2xl font-bold text-slate-550 dark:text-zinc-400 mt-2 font-mono">
+                Software Engineer & Full Stack Developer
+              </span>
             </motion.h1>
           </div>
 
-          {/* Rotating Text Area */}
+          {/* Rotating Text Area Area */}
           <div className="h-12 md:h-16 flex items-center overflow-hidden">
             <AnimatePresence mode="wait">
               <motion.p
@@ -72,7 +73,7 @@ export default function Hero() {
                 animate={{ y: 0, opacity: 1 }}
                 exit={{ y: -30, opacity: 0 }}
                 transition={{ duration: 0.3 }}
-                className="text-2xl md:text-4xl font-extrabold text-blue-600 dark:text-violet-400"
+                className="text-xl md:text-3xl font-extrabold text-blue-600 dark:text-violet-400"
               >
                 {TITLES[titleIdx]}
               </motion.p>
