@@ -1,0 +1,43 @@
+{
+  "status": "Available for freelancing & consulting",
+  "building": {
+    "title": "Built By Amos",
+    "description": "A world-class digital agency creating AI-driven solutions and high-converting SaaS products.",
+    "link": "https://builtbyamos.in"
+  },
+  "currentGoals": [
+    "Scale Built By Amos to 10+ active clients globally",
+    "Master advanced agentic AI architectures and workflows",
+    "Open-source 3 developer utilities for Next.js and Tailwind CSS"
+  ],
+  "learning": [
+    "Advanced Large Language Model (LLM) Fine-Tuning & Prompt Engineering",
+    "Distributed systems & performance optimization in Next.js App Router",
+    "Motion design integration with React Three Fiber"
+  ],
+  "focusAreas": [
+    "Full-Stack Development (Next.js, TS, Node.js)",
+    "AI Agent Integrations & Automated Workflows",
+    "SaaS Architecture & Bootstrapping",
+    "Motion & Premium UI/UX Design"
+  ],
+  "books": [
+    { "title": "Zero to One", "author": "Peter Thiel", "status": "Reading" },
+    { "title": "Atomic Habits", "author": "James Clear", "status": "Completed" },
+    { "title": "The Pragmatic Programmer", "author": "Andy Hunt & Dave Thomas", "status": "Completed" }
+  ],
+  "courses": [
+    { "title": "Generative AI & Agentic Workflows", "provider": "DeepLearning.AI", "status": "Completed" },
+    { "title": "Advanced Next.js Architecture", "provider": "Vercel / Frontend Masters", "status": "In Progress" }
+  ],
+  "favoriteTools": [
+    "VS Code / Cursor",
+    "Next.js & React",
+    "Tailwind CSS",
+    "Framer Motion",
+    "Git & GitHub",
+    "Supabase & PostgreSQL",
+    "Vercel",
+    "Gemini & OpenAI API"
+  ]
+}

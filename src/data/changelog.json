@@ -1,0 +1,44 @@
+[
+  {
+    "date": "July 2026",
+    "title": "Launched Portfolio V3",
+    "category": "Project",
+    "description": "Released a fully-interactive, motion-rich personal portfolio featuring a global command palette, real-time AI assistant, and Life OS integration. Optimized for sub-second page loads and custom micro-interactions.",
+    "tags": ["Next.js", "Framer Motion", "Tailwind CSS", "TypeScript"]
+  },
+  {
+    "date": "March 2026",
+    "title": "Founded Built By Amos Agency",
+    "category": "Agency",
+    "description": "Launched 'Built By Amos' (https://builtbyamos.in), a design-first development agency helping startups build SaaS products, custom AI applications, and premium websites. Scaled to serve multiple regional and international clients.",
+    "tags": ["Entrepreneurship", "AI Solutions", "Product Design"]
+  },
+  {
+    "date": "October 2025",
+    "title": "Built AI Assistant & Automation Systems",
+    "category": "AI",
+    "description": "Developed several internal and client-facing AI assistants utilizing Gemini and OpenAI APIs, creating automated lead-generation flows, database scraping, and CRM integrations.",
+    "tags": ["AI Tools", "Node.js", "APIs", "Automation"]
+  },
+  {
+    "date": "April 2025",
+    "title": "Web Developer & Management - Joyal Services Pvt. Ltd.",
+    "category": "Experience",
+    "description": "Led web development initiatives, designed local ERP systems, and handled client service management modules. Decreased system load times by 40% and streamlined support ticketing.",
+    "tags": ["React", "Express", "MongoDB", "Management"]
+  },
+  {
+    "date": "September 2024",
+    "title": "Completed Diploma in Computer Science Engineering",
+    "category": "Education",
+    "description": "Graduated from Jharkhand University of Technology (JUT) with a Diploma in Computer Science Engineering. Specialized in data structures, database management systems, and web architecture.",
+    "tags": ["JUT", "Computer Science", "Engineering"]
+  },
+  {
+    "date": "January 2024",
+    "title": "Launched First SaaS Project: Garage Management System",
+    "category": "Project",
+    "description": "Designed and deployed a comprehensive ERP and management web application for local automotive services. Handled job cards, mechanic assignments, inventory, and automated invoice PDF generation.",
+    "tags": ["Full-Stack", "Node.js", "MongoDB", "React"]
+  }
+]
